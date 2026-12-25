@@ -1,0 +1,14 @@
+# StarterPack - Default GUI components
+
+## Purpose
+Contains buttons, frames, and UI elements from your baseplate template.
+This is where players see buttons and menus when they first spawn.
+
+---
+
+## Contents to Add
+As you build systems:
+- Main menu frames
+- Inventory slots
+- Chat windows
+- HUD elements
