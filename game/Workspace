@@ -1,0 +1,22 @@
+# Workspace - The main scene hierarchy
+
+## Core Components
+- **Terrain** - The ground layer (baseplate foundation)
+- **Baseplate** - Your main platform at 0, 10, 0
+- **SpawnLocation** - Where players spawn
+- **Camera** - Your viewpoint camera
+
+---
+
+## Contents to Add
+
+As you modify the map in Roblox Studio:
+- Parts, models, and meshes
+- Scripts and ModuleScripts
+- Lighting effects
+
+---
+
+## Git History Strategy
+
+This folder tracks your **visual hierarchy** separately from scripts in `game/ServerScriptService`.
