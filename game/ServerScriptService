@@ -1,0 +1,15 @@
+# ServerScriptService - Server-side logic hub
+
+## Purpose
+Empty/minimal, perfect for:
+- Server events and state management
+- Leaderboards and data stores
+- Physics manipulation scripts
+
+---
+
+## Contents to Add
+As you build systems:
+- Main loops and tickers
+- Event handlers
+- Data store wrappers
