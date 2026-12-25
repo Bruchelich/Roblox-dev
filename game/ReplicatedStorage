@@ -1,0 +1,16 @@
+# ReplicatedStorage - Shared assets for networked objects
+
+## Purpose
+Empty, ready for:
+- Tools and weapons
+- Character accessories
+- Networked parts
+- RemoteEvents for communication
+
+---
+
+## Contents to Add
+As you build systems:
+- Player tools
+- Shared models
+- RemoteEvent wrappers
