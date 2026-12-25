@@ -15,50 +15,44 @@ Your baseplate foundation consists of:
 ### Core Components
 - **Terrain** - The ground layer
 - **Baseplate (Part)** - Your main platform at 0, 10, 0
-- **SpawnLocation** - Where players spawn
+- **SpawnLocation** - Where players spawn (with decal and texture)
 - **Camera** - Your viewpoint camera
 
-### Spawn Location Details
-The SpawnLocation contains:
-- **Decal** - Visual marker at spawn point
-- **Texture** - Surface detail on the baseplate
+### Storage Services (Ready for Content)
 
----
-
-## Storage Services (Ready for Content)
-
-### ServerScriptService
+#### ServerScriptService
 *Currently empty/minimal*  
 → Use this for server-side logic, events, and state management
 
-### ReplicatedStorage  
-*Currently empty*  
+#### ReplicatedStorage
+*Empty, ready for tools*  
 → Perfect for shared assets, tools, and networked objects
 
-### StarterPack
+#### StarterPack
 *Has default GUI elements*  
 → Contains buttons, frames, and UI components from the baseplate template
 
 ---
 
-## Git History Strategy
+## The "As We Go" Workflow
 
-You now have **3 version branches** pointing to this snapshot:
+### **1. Live on `main`**
+Your evolving workspace where you do your daily editing.
 
-| Branch | Purpose |
-|--------|---------|
-| `main` | Your evolving workspace |
-| `v1.0` | First checkpoint of your foundation |
-| `v1.1` | Second checkpoint |
-| `v1.2` | Third checkpoint |
+### **2. Modify in Studio**
+Add parts, models, scripts, terrain edits, lighting effects.
 
----
+### **3. Tell Me the Milestone**
+When you hit a milestone (e.g., "added all the platforms"), say:
+- **"git commit"** → I'll create `v1.1` at this new state
+- **"foundation complete"** → I'll snapshot your baseplate foundation
+- **"mechanics ready"** → I'll capture your first gameplay system
 
-## Next Steps
-
-1. **Modify the map** in Roblox Studio (add zones, mechanics, etc.)
-2. **Tell me "git commit"** → I'll create a new version branch at that commit
-3. **Rollback anytime** → Checkout `v1.0` to see where you started
+### **4. Rollback Anytime**
+```bash
+git checkout v1.0
+# Now you're back to where you started!
+```
 
 ---
 
@@ -67,3 +61,15 @@ You now have **3 version branches** pointing to this snapshot:
 - **Scene Analysis** - For performance tracking and instance counting
 - **Search Game Tree** - For exploring your hierarchy
 - **Inspect Instance** - For detailed property viewing
+
+---
+
+## Your Foundation: Complete & Ready
+
+You currently have a clean baseplate with:
+- ✅ Terrain foundation
+- ✅ Baseplate platform
+- ✅ Spawn location marker
+- ✅ Camera viewpoint
+
+**Next milestone:** Add your first gameplay mechanic or zone! 🎯
